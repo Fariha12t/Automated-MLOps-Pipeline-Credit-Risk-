@@ -166,6 +166,3 @@ pytest tests/ -v --cov=src --cov-report=term-missing
 
 ---
 
-## License
-
-MIT
